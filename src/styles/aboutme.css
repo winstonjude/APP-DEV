@@ -1,0 +1,31 @@
+.about-me {
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 800px;
+  text-align: center;
+  background: linear-gradient(135deg, #f9f9f9, #eaeaea);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-me:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.about-me h2 {
+  color: #222;
+  font-size: 28px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.about-me p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 600px;
+}

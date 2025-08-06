@@ -1,0 +1,13 @@
+.header {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  color: #222;
+  padding: 20px 30px;
+  text-align: center;
+  margin-bottom: 40px;
+  width: 100%;
+  background: linear-gradient(135deg, hsl(187, 87%, 78%), #f0f0f0);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  letter-spacing: 1px;
+  font-weight: 600;
+}
